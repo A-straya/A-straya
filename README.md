@@ -150,42 +150,6 @@ The internet is a hostile network that happens to carry cat videos. Everything I
 <img src="assets/h-missions.svg" width="100%" alt="MISSIONS"/>
 <div align="center">
 <a name="missions"></a>
-
-
-
-
-
-
-
-
-<a name="telemetry"></a>
-
-## Telemetry
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=A-straya&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" width="49%" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-straya&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" width="49%" alt="Top languages">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-straya&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph">
-
-<img src="https://raw.githubusercontent.com/A-straya/A-straya/output/snake-dark.svg" width="100%" alt="Snake animation">
-
-</div>
-
-<a name="connect"></a>
-
-## Connect
-
-<div align="center">
-
-<a href="https://linkedin.com/in/YOUR-NAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:YOUR@EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:3d7bff&height=120&section=footer&animation=twinkling" width="100%" alt="Footer">
-
-<img src="https://komarev.com/ghpvc/?username=A-straya&label=PROFILE+VIEWS&color=3d7bff&style=flat-square" alt="Profile views">
-
 </div>
 
 > *if I can not win, I will keep fighting till the bitter end.*
