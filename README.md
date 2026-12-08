@@ -149,21 +149,6 @@ The internet is a hostile network that happens to carry cat videos. Everything I
 
 <img src="assets/h-missions.svg" width="100%" alt="MISSIONS"/>
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:3d7bff&height=180&section=header&text=A-straya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Projects%20for%20companies%20and%20campus&descAlignY=58&descSize=18" width="100%" alt="A-straya">
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3D7BFF&center=true&vCenter=true&width=640&height=40&lines=Building+real+projects;Enterprise+missions+delivered;Campus+projects+shipped;Always+learning+something+new" alt="Typing animation"></a>
-
-<br>
-
-<a href="#missions"><code>missions</code></a> &nbsp;
-<a href="#campus"><code>campus</code></a> &nbsp;
-<a href="#stack"><code>stack</code></a> &nbsp;
-<a href="#telemetry"><code>telemetry</code></a> &nbsp;
-<a href="#connect"><code>connect</code></a>
-
-</div>
-
 <a name="missions"></a>
 
 
