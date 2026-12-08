@@ -148,24 +148,137 @@ The internet is a hostile network that happens to carry cat videos. Everything I
 <br/>
 
 <img src="assets/h-missions.svg" width="100%" alt="MISSIONS"/>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:3d7bff&height=180&section=header&text=A-straya&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Projects%20for%20companies%20and%20campus&descAlignY=58&descSize=18" width="100%" alt="A-straya">
+
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=3D7BFF&center=true&vCenter=true&width=640&height=40&lines=Building+real+projects;Enterprise+missions+delivered;Campus+projects+shipped;Always+learning+something+new" alt="Typing animation"></a>
+
+<br>
+
+<a href="#missions"><code>missions</code></a> &nbsp;
+<a href="#campus"><code>campus</code></a> &nbsp;
+<a href="#stack"><code>stack</code></a> &nbsp;
+<a href="#telemetry"><code>telemetry</code></a> &nbsp;
+<a href="#connect"><code>connect</code></a>
+
+</div>
+
+<a name="missions"></a>
+
+## Missions
+
+<img align="right" width="260" src="https://raw.githubusercontent.com/A-straya/A-straya/main/assets/img/force-of-will.png" alt="Force of Will">
+
+Real projects delivered for companies and my university. Each one shows the problem, what I built, and the result.
+
+<br clear="right">
+
+### Enterprise
 
 <table>
 <tr>
-<td width="36%" valign="middle">
+<td width="50%" valign="top">
 
-<img src="assets/img/force-of-will.png" alt="Force of will" width="100%"/>
+**[Project name](https://github.com/A-straya/REPO)**
+`Company name` / `2026`
+
+One sentence on the problem, then one on your result.
+
+![Tech1](https://img.shields.io/badge/Tech1-3d7bff?style=flat-square&logo=github&logoColor=white) ![Tech2](https://img.shields.io/badge/Tech2-0f172a?style=flat-square)
 
 </td>
-<td valign="middle">
+<td width="50%" valign="top">
 
-| | Quest | Status |
-|:-:|---|:-:|
-|  | Build & document professional Cisco CCNA labs | `IN PROGRESS` |
-|  | Automate networking tasks with Python | `IN PROGRESS` |
-|  | Internet-scanning projects & write-ups | `ONGOING` |
-|  | Set up IDS + central logging and tune the alerts | `QUEUED` |
-|  | Land a network / security role | `FINAL BOSS` |
-| ▒▒ | ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ | `[REDACTED]` |
+**[Project name](https://github.com/A-straya/REPO)**
+`Company name` / `2026`
+
+Problem, solution, result.
+
+![Tech1](https://img.shields.io/badge/Tech1-3d7bff?style=flat-square) ![Tech2](https://img.shields.io/badge/Tech2-0f172a?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<a name="campus"></a>
+
+### University campus
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[Campus project](https://github.com/A-straya/REPO)**
+`University` / `2026`
+
+What you built and who uses it.
+
+![Tech](https://img.shields.io/badge/Tech-3d7bff?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+**[Campus project](https://github.com/A-straya/REPO)**
+`University` / `2026`
+
+What you built and who uses it.
+
+![Tech](https://img.shields.io/badge/Tech-3d7bff?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br>
+
+| Repository | What it covers |
+|---|---|
+| [repo-name](https://github.com/A-straya/repo-name) | Short description |
+
+</details>
+
+<a name="stack"></a>
+
+## Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,python,js,html,css,docker&theme=dark" alt="Skills">
+
+</div>
+
+<a name="telemetry"></a>
+
+## Telemetry
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=A-straya&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" width="49%" alt="GitHub stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-straya&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" width="49%" alt="Top languages">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-straya&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph">
+
+<img src="https://raw.githubusercontent.com/A-straya/A-straya/output/snake-dark.svg" width="100%" alt="Snake animation">
+
+</div>
+
+<a name="connect"></a>
+
+## Connect
+
+<div align="center">
+
+<a href="https://linkedin.com/in/YOUR-NAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:YOUR@EMAIL"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:3d7bff&height=120&section=footer&animation=twinkling" width="100%" alt="Footer">
+
+<img src="https://komarev.com/ghpvc/?username=A-straya&label=PROFILE+VIEWS&color=3d7bff&style=flat-square" alt="Profile views">
+
+</div>
 
 > *if I can not win, I will keep fighting till the bitter end.*
 
