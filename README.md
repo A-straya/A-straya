@@ -166,89 +166,12 @@ The internet is a hostile network that happens to carry cat videos. Everything I
 
 <a name="missions"></a>
 
-## Missions
 
-<img align="right" width="260" src="https://raw.githubusercontent.com/A-straya/A-straya/main/assets/img/force-of-will.png" alt="Force of Will">
 
-Real projects delivered for companies and my university. Each one shows the problem, what I built, and the result.
 
-<br clear="right">
 
-### Enterprise
 
-<table>
-<tr>
-<td width="50%" valign="top">
 
-**[Project name](https://github.com/A-straya/REPO)**
-`Company name` / `2026`
-
-One sentence on the problem, then one on your result.
-
-![Tech1](https://img.shields.io/badge/Tech1-3d7bff?style=flat-square&logo=github&logoColor=white) ![Tech2](https://img.shields.io/badge/Tech2-0f172a?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-**[Project name](https://github.com/A-straya/REPO)**
-`Company name` / `2026`
-
-Problem, solution, result.
-
-![Tech1](https://img.shields.io/badge/Tech1-3d7bff?style=flat-square) ![Tech2](https://img.shields.io/badge/Tech2-0f172a?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-<a name="campus"></a>
-
-### University campus
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Campus project](https://github.com/A-straya/REPO)**
-`University` / `2026`
-
-What you built and who uses it.
-
-![Tech](https://img.shields.io/badge/Tech-3d7bff?style=flat-square)
-
-</td>
-<td width="50%" valign="top">
-
-**[Campus project](https://github.com/A-straya/REPO)**
-`University` / `2026`
-
-What you built and who uses it.
-
-![Tech](https://img.shields.io/badge/Tech-3d7bff?style=flat-square)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More projects</b></summary>
-<br>
-
-| Repository | What it covers |
-|---|---|
-| [repo-name](https://github.com/A-straya/repo-name) | Short description |
-
-</details>
-
-<a name="stack"></a>
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,linux,python,js,html,css,docker&theme=dark" alt="Skills">
-
-</div>
 
 <a name="telemetry"></a>
 
