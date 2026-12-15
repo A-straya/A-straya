@@ -1,181 +1,253 @@
 
-<!-- ===== BANNER (unchanged) ===== -->
-<p align="center">
-  <a href="assets/banner.svg"><img src="assets/banner.svg" alt="Network & systems security" width="100%"/></a>
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/ROLE-NETWORK__SYSTEMS__SECURITY-4fd69c?style=for-the-badge&labelColor=040b0d"/>
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-4fd69c?style=for-the-badge&labelColor=040b0d"/>
-  <img src="https://img.shields.io/badge/HAT-CLASSIFIED-ff7b86?style=for-the-badge&labelColor=040b0d"/>
-</p>
+div align="center">
 
-<!-- ===== ABOUT_ME (unchanged) ===== -->
-<img src="assets/h-about.svg" alt="ABOUT_ME" width="100%"/>
+<img src="assets/banner.svg" alt="Network & systems security" width="100%"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/ROLE-NETWORK_%26_SYSTEMS_SECURITY-2f5fbf?style=for-the-badge&labelColor=05070d"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-3fae86?style=for-the-badge&labelColor=05070d"/>
+<img src="https://img.shields.io/badge/HAT-%E2%96%92%E2%96%92%E2%96%92%E2%96%92%E2%96%92%E2%96%92-8a93a6?style=for-the-badge&labelColor=05070d"/>
+
+</div>
+
+<br/>
+
+<img src="assets/h-about.svg" width="100%" alt="ABOUT_ME"/>
 
 <table>
 <tr>
-<td width="40%"><img src="assets/dossier.svg" alt="dossier" width="100%"/></td>
-<td>
+<td width="46%" valign="top">
+
+<img src="assets/dossier.svg" alt="Subject dossier" width="100%"/>
+
+</td>
+<td valign="top">
 
 ### `> whoami`
-Studying networks, systems and cybersecurity. Building CCNA labs, automating the boring parts with Python, and breaking my own setups before anyone else does.
 
+I study **networks, systems and cybersecurity**. I like designing networks, living in Linux, and automating the boring parts of networking with Python. I'm happiest making things hard to break and then reading the logs to see who knocked.
+
+```bash
+$ cat /etc/aya.conf
+name        = "Aya"
+studying    = ["networks", "systems", "cybersecurity"]
+building    = "professional Cisco CCNA labs"
+automating  = "networking with python"
+os          = ["linux", "windows"]
+mindset     = "trust nothing. verify everything."
+hat_color   = "▒▒▒▒▒▒"        # classified
+$ _
 ```
-# /etc/aya.conf
-name      = Aya Hathout
-studies   = networks / systems / cybersecurity
-building  = CCNA labs
-automate  = python
-hat       = [CLASSIFIED]
-```
+
+> every lab, scan and topology gets documented here.
 
 </td>
 </tr>
 </table>
 
-<!-- ===== ARSENAL (unchanged) ===== -->
-<img src="assets/h-arsenal.svg" alt="ARSENAL" width="100%"/>
+<br/>
 
-**Network & Defense**
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-4fd69c?style=flat-square&labelColor=040b0d)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat-square&logo=pfsense&logoColor=white)
-![Snort](https://img.shields.io/badge/Snort-ff7b86?style=flat-square&labelColor=040b0d)
-![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white)
-
-**Systems & Code**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square&logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
-
-<p align="center"><a href="assets/img/hardware.gif"><img src="assets/img/hardware.gif" alt="HW_BAY.LOG" width="60%"/></a></p>
-
-<!-- ===== NETWORK_MAP (title band unchanged, NEW topology) ===== -->
-<img src="assets/h-topology.svg" alt="NETWORK_MAP" width="100%"/>
+<img src="assets/h-arsenal.svg" width="100%" alt="ARSENAL"/>
 
 <table>
 <tr>
-<td width="34%"><img src="assets/img/rack.gif" alt="RACK_01.LIVE" width="100%"/></td>
-<td>
+<td valign="middle" align="center">
+
+** Network & Defense**
+
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-05070d?style=for-the-badge&logoColor=6c9cff)
+![Cisco](https://img.shields.io/badge/Cisco_Packet_Tracer-049fd9?style=for-the-badge&logo=cisco&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=for-the-badge&logo=pfsense&logoColor=white)
+![Snort](https://img.shields.io/badge/Snort%2FSuricata-ef3b2d?style=for-the-badge&logoColor=white)
+![WireGuard](https://img.shields.io/badge/WireGuard-88171a?style=for-the-badge&logo=wireguard&logoColor=white)
+
+** Systems & Code**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+
+</td>
+<td width="40%" valign="middle">
+
+<img src="assets/img/hardware.gif" alt="Hardware bay" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/h-topology.svg" width="100%" alt="NETWORK_MAP"/>
+
+<table>
+<tr>
+<td width="40%" valign="middle">
+
+<img src="assets/img/rack.gif" alt="Rack, live feed" width="100%"/>
+
+</td>
+<td valign="middle">
 
 **how I think about a network**
-1. **outside**: untrusted by default
-2. **edge**: dual ISP, NAT, filtering
-3. **inside**: segmented by VLAN, routed at the core
-4. **always logged**: if it isn't logged, it didn't happen
+
+```text
+outside   ->  untrusted
+edge      ->  default-deny
+inside    ->  segmented (VLANs + ACLs)
+always    ->  logged
+```
+
+<sub>every CCNA topology I build follows these four rules.</sub>
 
 </td>
 </tr>
 </table>
 
-<p align="center">
-  <img src="assets/v2/topology.svg" alt="CAMPUS_GRID.EXE: dual-ISP campus topology" width="100%"/>
-  <br/><sub>campus lab: 2 ISPs, 2 edge routers, redundant multilayer core, 4 floors, VLANs 10-80</sub>
-</p>
+<img src="assets/topology.svg" width="100%" alt="Segmented network topology"/>
 
-<!-- ===== THREAT_MODEL (title band unchanged, NEW kill chain) ===== -->
-<img src="assets/h-threat.svg" alt="THREAT_MODEL" width="100%"/>
+<br/>
+
+<img src="assets/h-threat.svg" width="100%" alt="THREAT_MODEL"/>
 
 <table>
 <tr>
-<td>
+<td valign="middle">
 
 ### `> trust nothing`
-- scan yourself first
-- least privilege everywhere
-- logs, always
-- encrypt in transit and at rest
+
+The internet is a hostile network that happens to carry cat videos. Everything I build assumes someone is watching, scanning or logging.
+
+-  **scan yourself first**: if I can find it, so can they
+-  **least privilege** by default
+-  **logs or it didn't happen**
+-  **encrypt** what you'd hate to see in a pcap
 
 </td>
-<td width="34%"><img src="assets/img/threat-model.png" alt="threat model" width="100%"/></td>
-</tr>
-</table>
+<td width="40%" valign="middle">
 
-<p align="center">
-  <img src="assets/v2/killchain.svg" alt="KILL_CHAIN.MAP" width="100%"/>
-</p>
-
-<!-- ===== SKILL_SCAN (unchanged) ===== -->
-<img src="assets/h-scan.svg" alt="SKILL_SCAN" width="100%"/>
-
-<p align="center">
-  <img src="assets/portscan.svg" alt="skills as an nmap scan" width="100%"/>
-  <br/><sub>skills as an nmap scan</sub>
-</p>
-
-<!-- ===== MISSIONS (title band unchanged, NEW mission log) ===== -->
-<img src="assets/h-missions.svg" alt="MISSIONS" width="100%"/>
-
-<p align="center"><img src="assets/img/force-of-will.png" alt="FORCE_OF_WILL.SAV" width="360"/></p>
-
-<p align="center">
-  <img src="assets/v2/quests.svg" alt="MISSION_LOG.SAV" width="100%"/>
-</p>
-
-<!-- ===== TELEMETRY (unchanged) ===== -->
-<img src="assets/h-stats.svg" alt="TELEMETRY" width="100%"/>
-
-<table>
-<tr>
-<td width="40%"><img src="assets/img/heartbeat.png" alt="HEARTBEAT.LOG" width="100%"/></td>
-<td align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=A-straya&theme=dark" alt="streak stats" width="100%"/><br/><sub>the machine never misses a commit.</sub></td>
-</tr>
-</table>
-
-<p align="center"><img src="https://raw.githubusercontent.com/A-straya/A-straya/output/snake-dark.svg" alt="contribution snake" width="100%"/></p>
-
-<!-- ===== PROJECTS (title band unchanged, NEW mission cards) ===== -->
-<img src="assets/h-projects.svg" alt="PROJECTS" width="100%"/>
-
-<p align="center">
-  <a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="assets/v2/projects/mission-ccna.svg" alt="MISSION_01: CCNA Learning Path" width="100%"/></a>
-  <a href="https://github.com/A-straya/Linux-Learning-Path"><img src="assets/v2/projects/mission-linux.svg" alt="MISSION_02: Linux Learning Path" width="100%"/></a>
-</p>
-
-<!-- add these once their card text is filled in (tools/make_cards.py):
-<a href="https://github.com/A-straya/REPO-NAME"><img src="assets/v2/projects/mission-enterprise.svg" width="100%"/></a>
-<a href="https://github.com/A-straya/REPO-NAME"><img src="assets/v2/projects/mission-campus.svg" width="100%"/></a>
--->
-
-| project | stack |
-|---|---|
-| **internet-scanning** | Nmap, Python |
-| **net-automation** | Python, netmiko |
-
-<!-- ===== COMMS (unchanged: fill in your real links) ===== -->
-<img src="assets/h-comms.svg" alt="COMMS" width="100%"/>
-
-<table>
-<tr>
-<td width="30%"><img src="assets/img/inspector.png" alt="PACKET_INSPECTOR" width="100%"/></td>
-<td>
-
-**> ping me**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-4fd69c?style=for-the-badge&logo=gmail&logoColor=040b0d)](mailto:YOUR_EMAIL)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/YOUR_DISCORD_ID)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_THM_USERNAME)
+<img src="assets/img/threat-model.png" alt="Threat model" width="100%"/>
 
 </td>
 </tr>
 </table>
 
-<!-- ===== CLASSIFIED (unchanged: paste your original string) ===== -->
+<br/>
+
+<img src="assets/h-scan.svg" width="100%" alt="SKILL_SCAN"/>
+
+<img src="assets/portscan.svg" width="100%" alt="Skills as an nmap scan"/>
+
+<br/>
+
+<img src="assets/h-missions.svg" width="100%" alt="MISSIONS"/>
+<div align="center">
+<a name="missions"></a>
+</div>
+
+> *if I can not win, I will keep fighting till the bitter end.*
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="assets/h-stats.svg" width="100%" alt="TELEMETRY"/>
+
+<table>
+<tr>
+<td width="36%" valign="middle">
+
+<img src="assets/img/heartbeat.png" alt="Heartbeat log" width="100%"/>
+
+</td>
+<td valign="middle" align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=A-straya&theme=dark&hide_border=true&background=05070d&stroke=2f5fbf&ring=3fae86&fire=8dffc0&currStreakLabel=e6efff&sideLabels=a8f0cc&currStreakNum=ffffff&sideNums=ffffff&dates=8a93a6&border_radius=12" alt="Streak stats" width="100%"/>
+
+<sub>the machine never misses a commit.</sub>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<!-- Snake: run Actions > Generate Snake once after uploading -->
+<img src="https://raw.githubusercontent.com/A-straya/A-straya/output/snake-dark.svg" alt="Contribution snake" width="100%"/>
+
+</div>
+
+<br/>
+
+<img src="assets/h-projects.svg" width="100%" alt="PROJECTS"/>
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🌐 **ccna-labs** | Cisco topologies with configs and step-by-step docs | Packet Tracer, Cisco IOS |
+| 📡 **internet-scanning** | Scanning experiments, methodology and findings | Nmap, Python |
+| 🐍 **net-automation** | Python scripts that configure and audit network gear | Python, netmiko |
+| 🐧 **linux-notes** | Hardening, services and everyday admin cheatsheets | Linux, Bash |
+
+
+<br/>
+
+<img src="assets/h-comms.svg" width="100%" alt="COMMS"/>
+
+<table>
+<tr>
+<td width="24%" valign="middle">
+
+<img src="assets/img/inspector.png" alt="Packet inspector" width="100%"/>
+
+</td>
+<td valign="middle" align="center">
+
+<sub>`> ping me. I inspect every packet.`</sub>
+
 <p align="center">
-  <b>clearance required</b><br/>
-  <img src="assets/img/id-scan.png" alt="SCAN_ID.BIN" width="420"/>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05070d" alt="LinkedIn"/></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/EMAIL-3fae86?style=for-the-badge&logo=gmail&logoColor=white&labelColor=05070d" alt="Email"/></a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=05070d" alt="Discord"/></a>
+  <a href="https://tryhackme.com/p/YOUR_THM_USERNAME"><img src="https://img.shields.io/badge/TRYHACKME-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
 </p>
 
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b> CLASSIFIED: clearance required</b></summary>
+<br/>
+
+<img src="assets/img/id-scan.png" alt="Identity scan" width="60%"/>
+
 ```
-<paste your original base64 string here>
+aGF0X2NvbG9yPSM4MDgwODAgLy8gc2ho
 ```
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=A-straya&color=4fd69c&style=flat-square" alt="views"/></p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4fd69c&height=100&section=footer" width="100%"/>
+<sub>not encrypted, just wearing a hat. which color? 🎩</sub>
+
+</details>
+
+<br/>
+
+<div align="center">
+
+<sub>`> trust nothing. verify everything._`</sub>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=A-straya&label=SYSTEM+ACCESSES&color=3fae86&style=for-the-badge&labelColor=05070d" alt="Profile views"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1a3a,100:3fae86&height=120&section=footer&reversal=true" width="100%" alt=""/>
