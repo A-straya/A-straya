@@ -1,19 +1,19 @@
 
 <div align="center">
 
-<img src="./assets/banner_gif_color.svg" width="100%" alt="session_01.exe // signal locked"/>
+<img src="./banner_gif_color.svg" width="100%" alt="session_01.exe // signal locked"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3800&pause=1400&color=BFE3FF&center=true&vCenter=true&width=620&height=40&lines=you+opened+this+page.;it+is+very+quiet+out+here.;the+oxygen+is+going+somewhere.;please+do+not+breathe+so+loud.;i+can+hear+you+scrolling." alt="transmission"/>
 
 <br/>
 
-<img src="./assets/badges_status.svg" alt="status badges"/><br/>
-<img src="./assets/badges_security.svg" alt="security badges"/><br/>
-<img src="./assets/badges_stack.svg" alt="stack badges"/>
+<img src="./badges_status.svg" alt="status badges"/><br/>
+<img src="./badges_security.svg" alt="security badges"/><br/>
+<img src="./badges_stack.svg" alt="stack badges"/>
 
 <br/><br/>
 
-<img src="./assets/band_who.svg" width="100%" alt="who am i"/>
+<img src="./band_who.svg" width="100%" alt="who am i"/>
 
 </div>
 
@@ -22,7 +22,7 @@
 <tr>
 <td width="55%" align="center" valign="middle">
 
-<img src="./assets/dossier_astraya.svg" width="100%" alt="SUBJECT_ASTRAYA.DAT"/>
+<img src="./dossier_astraya.svg" width="100%" alt="SUBJECT_ASTRAYA.DAT"/>
 
 </td>
 <td width="45%" align="left" valign="middle">
@@ -89,7 +89,7 @@
 
 <div align="center">
 
-<img src="./assets/band_vitals.svg" width="100%" alt="vital signs"/>
+<img src="./band_vitals.svg" width="100%" alt="vital signs"/>
 
 <br/>
 
@@ -104,13 +104,13 @@
 
 <br/><br/>
 
-<img src="./assets/band_log.svg" width="100%" alt="signal log"/>
+<img src="./band_log.svg" width="100%" alt="signal log"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=astraya&bg_color=00000000&color=9fd0ff&line=4aa3ff&point=e6f1ff&area=true&area_color=2b7cff&hide_border=true&title_color=bfe3ff" width="100%" alt="heartbeat"/>
 
 <br/>
 
-<img src="./assets/band_mission.svg" width="100%" alt="current mission"/>
+<img src="./band_mission.svg" width="100%" alt="current mission"/>
 
 </div>
 
@@ -133,7 +133,7 @@
 
 <br/><br/>
 
-<img src="./assets/band_support.svg" width="100%" alt="life support"/>
+<img src="./band_support.svg" width="100%" alt="life support"/>
 
 <table align="center">
 <tr>
@@ -146,19 +146,19 @@
 
 <br/>
 
-<img src="./assets/band_artifacts.svg" width="100%" alt="artifacts"/>
+<img src="./band_artifacts.svg" width="100%" alt="artifacts"/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=astraya&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
 
 <br/><br/>
 
-<img src="./assets/band_crawl.svg" width="100%" alt="something crawls"/>
+<img src="./band_crawl.svg" width="100%" alt="something crawls"/>
 
 <img src="https://raw.githubusercontent.com/astraya/astraya/output/github-snake-dark.svg" width="100%" alt="snake"/>
 
 <br/>
 
-<img src="./assets/band_terminal.svg" width="100%" alt="terminal"/>
+<img src="./tband_terminal.svg" width="100%" alt="terminal"/>
 
 </div>
 
