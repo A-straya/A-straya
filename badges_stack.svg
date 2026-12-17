@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 596 48" width="596" height="48" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace">
+<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g transform="translate(6.0,4)">
+ <polygon points="14,1 86.4,1 99.4,14 99.4,26 86.4,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#bfe3ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="4.9s" begin="0.7s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 86.4,1 99.4,14 99.4,26 86.4,39 14,39 1,26 1,14" fill="none" stroke="#bfe3ff" stroke-width="2.2" stroke-dasharray="26 281" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-307" dur="8.5s" begin="0.7s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#bfe3ff"><animate attributeName="opacity" values="1;.15;1" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#bfe3ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="0.7s" repeatCount="indefinite"/></circle>
+ 
+ <text x="32.0" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">PYTHON</text>
+</g>
+<g transform="translate(118.4,4)">
+ <polygon points="14,1 78.0,1 91.0,14 91.0,26 78.0,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#9fd0ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="3.7s" begin="1.9s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 78.0,1 91.0,14 91.0,26 78.0,39 14,39 1,26 1,14" fill="none" stroke="#9fd0ff" stroke-width="2.2" stroke-dasharray="26 264" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-290" dur="7.1s" begin="1.9s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#9fd0ff"><animate attributeName="opacity" values="1;.15;1" dur="2.8s" begin="1.9s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#9fd0ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="1.9s" repeatCount="indefinite"/></circle>
+ 
+ <text x="32.0" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">LINUX</text>
+</g>
+<g transform="translate(222.4,4)">
+ <polygon points="14,1 120.0,1 133.0,14 133.0,26 120.0,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#4aa3ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="4.1s" begin="0.8s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 120.0,1 133.0,14 133.0,26 120.0,39 14,39 1,26 1,14" fill="none" stroke="#4aa3ff" stroke-width="2.2" stroke-dasharray="26 348" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-374" dur="11.0s" begin="0.8s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#4aa3ff"><animate attributeName="opacity" values="1;.15;1" dur="2.3s" begin="0.8s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#4aa3ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="0.8s" repeatCount="indefinite"/></circle>
+ 
+ <text x="32.0" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">CISCO CCNA</text>
+</g>
+<g transform="translate(368.4,4)">
+ <polygon points="14,1 94.80000000000001,1 107.80000000000001,14 107.80000000000001,26 94.80000000000001,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#c9b8ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="4.7s" begin="2.5s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 94.80000000000001,1 107.80000000000001,14 107.80000000000001,26 94.80000000000001,39 14,39 1,26 1,14" fill="none" stroke="#c9b8ff" stroke-width="2.2" stroke-dasharray="26 298" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-324" dur="9.6s" begin="2.5s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#c9b8ff"><animate attributeName="opacity" values="1;.15;1" dur="1.8s" begin="2.5s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#c9b8ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+ 
+ <text x="32.0" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">WINDOWS</text>
+</g>
+<g transform="translate(489.2,4)">
+ <polygon points="14,1 86.4,1 99.4,14 99.4,26 86.4,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#e6f1ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="5.7s" begin="1.9s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 86.4,1 99.4,14 99.4,26 86.4,39 14,39 1,26 1,14" fill="none" stroke="#e6f1ff" stroke-width="2.2" stroke-dasharray="26 281" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-307" dur="9.1s" begin="1.9s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#e6f1ff"><animate attributeName="opacity" values="1;.15;1" dur="2.6s" begin="1.9s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#e6f1ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="1.9s" repeatCount="indefinite"/></circle>
+ 
+ <text x="32.0" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">GITHUB</text>
+</g>
+</svg>

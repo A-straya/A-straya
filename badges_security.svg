@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 698 48" width="698" height="48" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace">
+<defs><filter id="g" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g transform="translate(6.0,4)">
+ <polygon points="14,1 145.2,1 158.2,14 158.2,26 145.2,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#2b7cff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="5.9s" begin="2.9s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 145.2,1 158.2,14 158.2,26 145.2,39 14,39 1,26 1,14" fill="none" stroke="#2b7cff" stroke-width="2.2" stroke-dasharray="26 398" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-424" dur="7.2s" begin="2.9s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#2b7cff"><animate attributeName="opacity" values="1;.15;1" dur="1.7s" begin="2.9s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#2b7cff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="2.9s" repeatCount="indefinite"/></circle>
+ <text x="32" y="23.0" font-size="9" letter-spacing="2" fill="#2b7cff" fill-opacity=".75">NET</text>
+ <text x="65.6" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">SEGMENTED</text>
+</g>
+<g transform="translate(177.2,4)">
+ <polygon points="14,1 163.20000000000002,1 176.20000000000002,14 176.20000000000002,26 163.20000000000002,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#4aa3ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="5.3s" begin="2.5s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 163.20000000000002,1 176.20000000000002,14 176.20000000000002,26 163.20000000000002,39 14,39 1,26 1,14" fill="none" stroke="#4aa3ff" stroke-width="2.2" stroke-dasharray="26 434" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-460" dur="9.7s" begin="2.5s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#4aa3ff"><animate attributeName="opacity" values="1;.15;1" dur="2.0s" begin="2.5s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#4aa3ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="2.5s" repeatCount="indefinite"/></circle>
+ <text x="32" y="23.0" font-size="9" letter-spacing="2" fill="#4aa3ff" fill-opacity=".75">FW</text>
+ <text x="58.4" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">DEFAULT-DENY</text>
+</g>
+<g transform="translate(366.4,4)">
+ <polygon points="14,1 127.19999999999999,1 140.2,14 140.2,26 127.19999999999999,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#9fd0ff" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="5.0s" begin="1.8s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 127.19999999999999,1 140.2,14 140.2,26 127.19999999999999,39 14,39 1,26 1,14" fill="none" stroke="#9fd0ff" stroke-width="2.2" stroke-dasharray="26 362" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-388" dur="9.3s" begin="1.8s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#9fd0ff"><animate attributeName="opacity" values="1;.15;1" dur="1.8s" begin="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#9fd0ff" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="1.8s" repeatCount="indefinite"/></circle>
+ <text x="32" y="23.0" font-size="9" letter-spacing="2" fill="#9fd0ff" fill-opacity=".75">AUTH</text>
+ <text x="72.8" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">MFA:ON</text>
+</g>
+<g transform="translate(519.6,4)">
+ <polygon points="14,1 158.4,1 171.4,14 171.4,26 158.4,39 14,39 1,26 1,14" fill="#03030f" fill-opacity=".92" stroke="#8a93a6" stroke-opacity=".55" stroke-width="1">
+   <animate attributeName="stroke-opacity" values=".25;.9;.25" dur="4.5s" begin="1.3s" repeatCount="indefinite"/></polygon>
+ <polygon points="14,1 158.4,1 171.4,14 171.4,26 158.4,39 14,39 1,26 1,14" fill="none" stroke="#8a93a6" stroke-width="2.2" stroke-dasharray="26 425" filter="url(#g)" opacity=".9">
+   <animate attributeName="stroke-dashoffset" values="0;-451" dur="9.9s" begin="1.3s" repeatCount="indefinite"/></polygon>
+ <circle cx="20" cy="20.0" r="3" fill="#8a93a6"><animate attributeName="opacity" values="1;.15;1" dur="3.0s" begin="1.3s" repeatCount="indefinite"/></circle>
+ <circle cx="20" cy="20.0" r="3" fill="none" stroke="#8a93a6" stroke-width=".8"><animate attributeName="r" values="3;9" dur="3s" begin="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="3s" begin="1.3s" repeatCount="indefinite"/></circle>
+ <text x="32" y="23.0" font-size="9" letter-spacing="2" fill="#8a93a6" fill-opacity=".75">THREAT</text>
+ <text x="87.2" y="24.0" font-size="12.5" font-weight="bold" letter-spacing="1" fill="#e6f1ff">REDACTED</text>
+</g>
+</svg>
