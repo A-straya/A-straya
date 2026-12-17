@@ -1,43 +1,23 @@
-
 <div align="center">
 
-<img src="./banner_gif_color.svg" width="100%" alt="session_01.exe // signal locked"/>
-
-<br/>
+<img src="./assets/banner_gif_color.svg" width="100%" alt="session_01.exe // signal locked"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3800&pause=1400&color=BFE3FF&center=true&vCenter=true&width=620&height=40&lines=you+opened+this+page.;it+is+very+quiet+out+here.;the+oxygen+is+going+somewhere.;please+do+not+breathe+so+loud.;i+can+hear+you+scrolling." alt="transmission"/>
 
 <br/>
 
-![role](https://img.shields.io/badge/ROLE-CS_%26_NETWORK_STUDENT-9FD0FF?style=for-the-badge&labelColor=01020A)
-![hat](https://img.shields.io/badge/HAT-WHITE-E6F1FF?style=for-the-badge&labelColor=01020A)
-![status](https://img.shields.io/badge/STATUS-ONLINE-4AA3FF?style=for-the-badge&labelColor=01020A)
-![o2](https://img.shields.io/badge/O%E2%82%82-3%25-C9B8FF?style=for-the-badge&labelColor=01020A)
+<img src="./assets/badges_status.svg" alt="status badges"/><br/>
+<img src="./assets/badges_security.svg" alt="security badges"/><br/>
+<img src="./assets/badges_stack.svg" alt="stack badges"/>
 
-![net](https://img.shields.io/badge/NET-SEGMENTED-2B7CFF?style=for-the-badge&labelColor=01020A)
-![fw](https://img.shields.io/badge/FW-DEFAULT--DENY-4AA3FF?style=for-the-badge&labelColor=01020A)
-![auth](https://img.shields.io/badge/AUTH-MFA%3AON-9FD0FF?style=for-the-badge&labelColor=01020A)
-![threat](https://img.shields.io/badge/THREAT_LEVEL-REDACTED-8A93A6?style=for-the-badge&labelColor=01020A)
+<br/><br/>
 
-![python](https://img.shields.io/badge/-Python-BFE3FF?style=for-the-badge&logo=python&logoColor=01020A&labelColor=01020A)
-![linux](https://img.shields.io/badge/-Linux-9FD0FF?style=for-the-badge&logo=linux&logoColor=01020A&labelColor=01020A)
-![cisco](https://img.shields.io/badge/-Cisco_CCNA-4AA3FF?style=for-the-badge&logo=cisco&logoColor=01020A&labelColor=01020A)
-![windows](https://img.shields.io/badge/-Windows-C9B8FF?style=for-the-badge&logo=windows&logoColor=01020A&labelColor=01020A)
-![github](https://img.shields.io/badge/-GitHub-E6F1FF?style=for-the-badge&logo=github&logoColor=01020A&labelColor=01020A)
+<!-- dossier directly under the badges -->
+<img src="./assets/dossier_astraya.svg" width="560" alt="SUBJECT_ASTRAYA.DAT"/>
 
-![views](https://komarev.com/ghpvc/?username=astraya&label=SOULS_PASSED_BY&color=2b7cff&style=for-the-badge&labelColor=01020a)
+<br/><br/>
 
-</div>
-
-<br/>
-
----
-
-<div align="center">
-
-## ▒▒ W H O &nbsp; A M &nbsp; I ▒▒
-
-<sub><i>transmission recovered &nbsp;·&nbsp; source: unknown &nbsp;·&nbsp; signal: degrading</i></sub>
+<img src="./assets/band_who.svg" width="100%" alt="who am i"/>
 
 </div>
 
@@ -98,58 +78,30 @@
 
 <br/>
 
-<!-- ═══════════════ MIDDLE : THE DOSSIER ═══════════════ -->
-
 <div align="center">
 
-## ▒▒ S U B J E C T &nbsp; F I L E ▒▒
-
-<sub><i>classified &nbsp;·&nbsp; clearance: you should not be here</i></sub>
+<img src="./assets/band_vitals.svg" width="100%" alt="vital signs"/>
 
 <br/>
 
 <table>
 <tr>
-<td align="center" valign="top" width="52%">
-
-<img src="./dossier_astraya.svg" width="100%" alt="SUBJECT_ASTRAYA.DAT"/>
-
-</td>
-<td align="center" valign="middle" width="48%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=astraya&show_icons=true&hide_border=true&bg_color=01020A&title_color=9FD0FF&text_color=BFE3FF&icon_color=C9B8FF&ring_color=4AA3FF&custom_title=VITAL%20SIGNS&text_bold=false" width="100%" alt="vital signs"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=astraya&layout=compact&hide_border=true&bg_color=01020A&title_color=9FD0FF&text_color=BFE3FF&custom_title=SIGNAL%20SOURCES" width="100%" alt="signal sources"/>
-
-<img src="https://streak-stats.demolab.com?user=astraya&hide_border=true&background=01020A&ring=9FD0FF&fire=C9B8FF&currStreakNum=E6F1FF&currStreakLabel=BFE3FF&sideNums=E6F1FF&sideLabels=9FD0FF&dates=8A93A6" width="100%" alt="breaths in a row"/>
-
-</td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=astraya&show_icons=true&hide_border=true&bg_color=00000000&title_color=9FD0FF&text_color=BFE3FF&icon_color=C9B8FF&ring_color=4AA3FF&custom_title=VITAL%20SIGNS" width="100%" alt="vital signs"/></td>
+<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=astraya&layout=compact&hide_border=true&bg_color=00000000&title_color=9FD0FF&text_color=BFE3FF&custom_title=SIGNAL%20SOURCES" width="100%" alt="signal sources"/></td>
 </tr>
 </table>
 
-</div>
+<img src="https://streak-stats.demolab.com?user=astraya&hide_border=true&background=00000000&ring=9FD0FF&fire=C9B8FF&currStreakNum=E6F1FF&currStreakLabel=BFE3FF&sideNums=E6F1FF&sideLabels=9FD0FF&dates=8A93A6" width="70%" alt="breaths in a row"/>
+
+<br/><br/>
+
+<img src="./assets/band_log.svg" width="100%" alt="signal log"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=astraya&bg_color=00000000&color=9fd0ff&line=4aa3ff&point=e6f1ff&area=true&area_color=2b7cff&hide_border=true&title_color=bfe3ff" width="100%" alt="heartbeat"/>
 
 <br/>
 
-<!-- ═══════════════ SIGNAL LOG ═══════════════ -->
-
-<div align="center">
-
-### ░ SIGNAL LOG ░
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=astraya&bg_color=01020a&color=9fd0ff&line=4aa3ff&point=e6f1ff&area=true&area_color=2b7cff&hide_border=true&title_color=bfe3ff&radius=8" width="100%" alt="heartbeat"/>
-
-<sub><i>every spike is proof i was still breathing that day</i></sub>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════ FEATURED LAB ═══════════════ -->
-
-<div align="center">
-
-### ░ CURRENT MISSION ░
+<img src="./assets/band_mission.svg" width="100%" alt="current mission"/>
 
 </div>
 
@@ -166,17 +118,13 @@
  └──────────────────────────────────────────────────────────────┘
 ```
 
-<sub>more small rooms &nbsp;→&nbsp; <a href="https://github.com/astraya?tab=repositories">all repositories</a> &nbsp;·&nbsp; ccna topologies, internet scanning, linux, python automation</sub>
-
-<br/>
-
-<!-- ═══════════════ ARSENAL ═══════════════ -->
-
 <div align="center">
 
-### ░ LIFE SUPPORT ░ <sub>(what keeps me alive out here)</sub>
+<sub>more small rooms &nbsp;→&nbsp; <a href="https://github.com/astraya?tab=repositories">all repositories</a> &nbsp;·&nbsp; ccna topologies, internet scanning, linux, python automation</sub>
 
-</div>
+<br/><br/>
+
+<img src="./assets/band_support.svg" width="100%" alt="life support"/>
 
 <table align="center">
 <tr>
@@ -189,28 +137,21 @@
 
 <br/>
 
-<!-- ═══════════════ TROPHIES + SNAKE ═══════════════ -->
-
-<div align="center">
-
-### ░ ARTIFACTS RECOVERED ░
+<img src="./assets/band_artifacts.svg" width="100%" alt="artifacts"/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=astraya&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
 
 <br/><br/>
 
-### ░ SOMETHING IS CRAWLING THROUGH THE CONTRIBUTIONS ░
+<img src="./assets/band_crawl.svg" width="100%" alt="something crawls"/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/astraya/astraya/output/github-snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/astraya/astraya/output/github-snake-dark.svg" width="100%" alt="snake"/>
-</picture>
-
-</div>
+<img src="https://raw.githubusercontent.com/astraya/astraya/output/github-snake-dark.svg" width="100%" alt="snake"/>
 
 <br/>
 
-<!-- ═══════════════ CURRENTLY ═══════════════ -->
+<img src="./assets/band_terminal.svg" width="100%" alt="terminal"/>
+
+</div>
 
 ```text
  $ whoami
@@ -230,16 +171,16 @@
  _
 ```
 
-<br/>
-
-<!-- ═══════════════ FOOTER ═══════════════ -->
-
 <div align="center">
 
 <sub>▒ &nbsp; no one can hear you in space &nbsp;·&nbsp; but the port is open &nbsp;·&nbsp; knock politely &nbsp; ▒</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:01020a,50:1b3fb8,100:9fd0ff&height=110&section=footer&text=signal%20lost&fontColor=E6F1FF&fontSize=18&fontAlignY=70" width="100%" alt=""/>
+<img src="https://komarev.com/ghpvc/?username=astraya&label=SOULS_PASSED_BY&color=1b3fb8&style=flat-square&labelColor=01020a" alt="views"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1b3fb8,100:9fd0ff&height=110&section=footer&text=signal%20lost&fontColor=E6F1FF&fontSize=18&fontAlignY=70" width="100%" alt=""/>
 
 </div>
