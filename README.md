@@ -2,30 +2,16 @@
 
 <img src="banner.svg" alt="ASTRAYA // floating in the void" width="100%">
 
-<br>
+<img src="ccna1.svg" alt="CCNA 1: Intro to Networks" height="26">
+<img src="ccna2.svg" alt="CCNA 2: Switching, Routing, Wireless" height="26">
+<img src="ccna3.svg" alt="CCNA 3: Enterprise Networking" height="26">
+<img src="status.svg" alt="Status: online" height="26">
 
-<img src="ccna1.svg" alt="CCNA 1: Intro to Networks">
-<img src="ccna2.svg" alt="CCNA 2: Switching, Routing, Wireless">
-<img src="ccna3.svg" alt="CCNA 3: Enterprise Networking">
-<img src="status.svg" alt="Status: online">
-
-<img src="stars_watching.svg" alt="Sparse stars, and something that blinks" width="100%">
+<img src="stars_watching.svg" alt="" width="100%">
 
 </div>
 
-<img src="dossier_astraya.svg" alt="SUBJECT_ASTRAYA.DAT" width="560" align="left">
-
-### ⟦ WHO AM I? ⟧
-
-**ASTRAYA.** cs + networks student. white hat. permission granted, always.
-
-- fluent in `ping`. scared of `sudo`.
-- i trust packets over people.
-- the logs say **1 observer**. not me.
-- i read the manual. it reads back.
-
-`breath: irregular` `o₂: falling`
-
+<img src="dossier_astraya.svg" alt="SUBJECT_ASTRAYA.DAT" width="70%" align="left"><img src="who_am_i.svg" alt="Who am I?" width="29%" align="left">
 <br clear="all">
 
 <div align="center">
@@ -38,22 +24,7 @@
 
 </div>
 
-<img src="traceroute_astraya.svg" alt="Traceroute in motion: five hops, two silent hops, and a host that answers before you send." width="640" align="left">
-
-<br><br>
-
-### ▼ &nbsp;U WANT TO DISCOVER MY WORK?
-
-**━━━━━━━━━━━━━━━━**
-
-every hop ends at a repository.
-
-**[➜ FOLLOW THE ROUTE](https://github.com/A-straya/CCNA-Learning-Path)**
-
-**━━━━━━━━━━━━━━━━**
-
-`CCNA` · `Linux` · `pentest` · `labs`
-
+<img src="traceroute_astraya.svg" alt="Traceroute in motion: five hops, two silent hops, and a host that answers before you send." width="70%" align="left"><a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="discover_work.svg" alt="U want to discover my work? Follow the route." width="29%" align="left"></a>
 <br clear="all">
 
 <div align="center">
@@ -64,34 +35,34 @@ every hop ends at a repository.
 
 <img src="stars_watching.svg" alt="" width="100%">
 
-<a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="invitation_astraya.svg" alt="You are invited. Enter the repositories. Start small, keep going. Signed Astraya." width="100%"></a>
+<a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="invitation_astraya.svg" alt="You are invited. Enter the repositories." width="100%"></a>
 
 <img src="stars_watching.svg" alt="" width="100%">
 
-<img src="contact_astraya.svg" alt="Contact me: LinkedIn, Gmail and TryHackMe." width="100%">
+<img src="contact_head.svg" alt="Contact me. Pick a door, knock politely." width="100%">
+
+<a href="LINKEDIN_URL"><img src="contact_linkedin.svg" alt="LinkedIn: Thrilled to Announce" width="32%"></a>
+<a href="mailto:YOUR_EMAIL@gmail.com"><img src="contact_gmail.svg" alt="Gmail: The Dead Drop" width="32%"></a>
+<a href="TRYHACKME_URL"><img src="contact_tryhackme.svg" alt="TryHackMe: The Legal Playground" width="32%"></a>
+
+<img src="contact_foot.svg" alt="No one is coming, but you can write first. Astraya." width="100%">
 
 <br>
 
-<a href="LINKEDIN_URL"><b>THRILLED TO ANNOUNCE™</b></a> &nbsp;◦&nbsp; <a href="mailto:YOUR_EMAIL@gmail.com"><b>THE DEAD DROP</b></a> &nbsp;◦&nbsp; <a href="TRYHACKME_URL"><b>THE LEGAL PLAYGROUND</b></a>
-
+<img src="windows.svg" alt="OS: Windows" height="27">
+<img src="linux.svg" alt="OS: Linux" height="27">
+<img src="kali.svg" alt="Distro: Kali Linux" height="27">
+<img src="powershell.svg" alt="Shell: PowerShell" height="27">
+<img src="bash.svg" alt="Shell: Bash" height="27">
+<img src="ssh.svg" alt="Remote: SSH" height="27">
 <br>
-
-<img src="windows.svg" alt="OS: Windows">
-<img src="linux.svg" alt="OS: Linux">
-<img src="kali.svg" alt="Distro: Kali Linux">
-<img src="powershell.svg" alt="Shell: PowerShell">
-<img src="bash.svg" alt="Shell: Bash">
-<img src="ssh.svg" alt="Remote: SSH">
+<img src="netcat.svg" alt="Recon: Netcat" height="27">
+<img src="wireshark.svg" alt="Sniffing: Wireshark" height="27">
+<img src="tcpdump.svg" alt="Capture: tcpdump" height="27">
 <br>
-<img src="netcat.svg" alt="Recon: Netcat">
-<img src="wireshark.svg" alt="Sniffing: Wireshark">
-<img src="tcpdump.svg" alt="Capture: tcpdump">
-<br>
-<img src="nmap.svg" alt="Recon: Nmap">
-<img src="metasploit.svg" alt="Exploit: Metasploit">
-<img src="python.svg" alt="Learning: Python">
-
-<br>
+<img src="nmap.svg" alt="Recon: Nmap" height="27">
+<img src="metasploit.svg" alt="Exploit: Metasploit" height="27">
+<img src="python.svg" alt="Learning: Python" height="27">
 
 <img src="footer_astraya.svg" alt="End of transmission. Astraya." width="100%">
 
