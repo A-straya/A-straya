@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace" role="img" aria-label="No one is coming, but you can write first. Astraya.">
+<title>No one is coming, but you can write first. Astraya.</title>
+<defs>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8fb7d9" stop-opacity=".3"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".95"/><stop offset="1" stop-color="#c9b8ff" stop-opacity=".3"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vg" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#c9b8ff" stop-opacity=".15"/><stop offset="1" stop-color="#c9b8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl2" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#4aa3ff" stop-opacity=".14"/><stop offset="1" stop-color="#4aa3ff" stop-opacity="0"/></radialGradient>
+<pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".07"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 4" dur="1.2s" repeatCount="indefinite"/></pattern>
+<filter id="g" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="rc"><rect width="900" height="60" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#rc)">
+<rect width="900" height="60" fill="#000"/><rect width="900" height="60" fill="url(#gl)"/><rect width="900" height="60" fill="url(#gl2)"/>
+<text x="450" y="28" font-size="9.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".85" text-anchor="middle">NO ONE IS COMING. BUT YOU CAN WRITE FIRST.</text>
+<text x="845" y="46" font-size="8.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".6" text-anchor="end">— ASTRAYA</text>
+<rect width="900" height="60" fill="url(#sc)"/><rect width="900" height="60" fill="url(#vg)"/></g>
+<rect x=".5" y=".5" width="899" height="59" rx="10" fill="none" stroke="url(#bd)"/>
+</svg>

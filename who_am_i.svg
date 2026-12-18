@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="336" viewBox="0 0 900 336" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace" role="img" aria-label="Who am I? Astraya: CS and networks student, white hat, learning CCNA, Linux and Python.">
+<title>Who am I? Astraya: CS and networks student, white hat, learning CCNA, Linux and Python.</title>
+<defs>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8fb7d9" stop-opacity=".3"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".95"/><stop offset="1" stop-color="#c9b8ff" stop-opacity=".3"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vg" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#c9b8ff" stop-opacity=".15"/><stop offset="1" stop-color="#c9b8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl2" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#4aa3ff" stop-opacity=".14"/><stop offset="1" stop-color="#4aa3ff" stop-opacity="0"/></radialGradient>
+<pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".07"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 4" dur="1.2s" repeatCount="indefinite"/></pattern>
+<filter id="g" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="rc"><rect width="900" height="336" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#rc)">
+<rect width="900" height="336" fill="#000"/><rect width="900" height="336" fill="url(#gl)"/><rect width="900" height="336" fill="url(#gl2)"/>
+<circle cx="58" cy="40" r="3" fill="#4aa3ff" filter="url(#g)"><animate attributeName="opacity" values="1;.1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="70" y="44" font-size="10.5" letter-spacing="4" fill="#bfe3ff" filter="url(#g)">SUBJECT FILE  ◦  PUBLIC PART</text>
+<text x="845" y="44" font-size="9.5" letter-spacing="2" fill="#8fb7d9" fill-opacity=".7" text-anchor="end">CLEARANCE: YOU</text>
+<text x="55" y="96" font-size="28" font-weight="bold" letter-spacing="3" fill="#c9b8ff" opacity="0">WHO AM I?<animate attributeName="opacity" values="0;.55;0;.4;0;0" keyTimes="0;.02;.04;.30;.32;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/><animate attributeName="x" values="58;52;55" keyTimes="0;.5;1" calcMode="discrete" dur="8s" repeatCount="indefinite"/></text>
+<text x="55" y="96" font-size="28" font-weight="bold" letter-spacing="3" fill="#e6f1ff" filter="url(#g)">WHO AM I?</text>
+<rect x="55" y="108" width="790" height="1" fill="url(#hl)"/>
+<text x="55" y="128" font-size="8.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".9">IDENTITY</text><rect x="55" y="136" width="40" height="1" fill="#4aa3ff" fill-opacity=".7"/>
+<text x="55" y="162" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>alias: ASTRAYA</text>
+<text x="55" y="185" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>CS + networks student</text>
+<text x="55" y="208" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>white hat. permission granted.</text>
+<text x="55" y="231" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>status: online. barely.</text>
+<text x="335" y="128" font-size="8.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".9">LEARNT</text><rect x="335" y="136" width="40" height="1" fill="#bfe3ff" fill-opacity=".7"/>
+<text x="335" y="162" font-size="11.5" fill="#bfe3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>CCNA 1 · 2 · 3</text>
+<text x="335" y="185" font-size="11.5" fill="#bfe3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>Windows · PowerShell</text>
+<text x="335" y="208" font-size="11.5" fill="#bfe3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>Linux · Nmap · Wireshark</text>
+<text x="335" y="231" font-size="11.5" fill="#bfe3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>Fedora · Kali · TryHackMe</text>
+<text x="600" y="128" font-size="8.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".9">STILL LEARNING</text><rect x="600" y="136" width="40" height="1" fill="#4aa3ff" fill-opacity=".7"/>
+<text x="600" y="162" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>Python</text>
+<text x="600" y="185" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>Packet Tracer</text>
+<text x="600" y="208" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>ethical hacking</text>
+<text x="600" y="231" font-size="11.5" fill="#4aa3ff" fill-opacity=".95"><tspan fill-opacity=".55">› </tspan>building campus, hospital, bank labs</text>
+<rect x="55" y="262" width="790" height="1" fill="url(#hl)"/>
+<text x="55" y="288" font-size="11.5" fill="#bfe3ff"><tspan fill-opacity=".55">$ </tspan>i trust packets more than people.</text>
+<text x="55" y="310" font-size="11.5" fill="#bfe3ff"><tspan fill-opacity=".55">$ </tspan>the logs say: 1 observer. it is not me.</text>
+<rect x="353" y="299" width="7" height="12" fill="#4aa3ff" filter="url(#g)"><animate attributeName="opacity" values="1;0;1" keyTimes="0;.5;1" calcMode="discrete" dur="1s" repeatCount="indefinite"/></rect>
+<path d="M600 296 H660 L668 286 L676 306 L684 290 L692 296 H845" fill="none" stroke="#4aa3ff" stroke-opacity=".8" filter="url(#g)" stroke-dasharray="260"><animate attributeName="stroke-dashoffset" values="260;0;0" keyTimes="0;.6;1" dur="3s" repeatCount="indefinite"/></path>
+<text x="845" y="318" font-size="8.5" letter-spacing="3" fill="#8fb7d9" fill-opacity=".6" text-anchor="end">BREATH: IRREGULAR</text>
+
+<rect width="900" height="336" fill="url(#sc)"/><rect width="900" height="336" fill="url(#vg)"/></g>
+<rect x=".5" y=".5" width="899" height="335" rx="10" fill="none" stroke="url(#bd)"/>
+</svg>

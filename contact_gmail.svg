@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="110" viewBox="0 0 300 110" font-family="'JetBrains Mono','Fira Code','Cascadia Mono',Consolas,'Courier New',monospace" role="img" aria-label="Contact: Gmail">
+<title>Contact: Gmail</title>
+<defs>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#8fb7d9" stop-opacity=".3"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".95"/><stop offset="1" stop-color="#c9b8ff" stop-opacity=".3"/></linearGradient>
+<linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#bfe3ff" stop-opacity="0"/><stop offset=".5" stop-color="#bfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#bfe3ff" stop-opacity="0"/></linearGradient>
+<radialGradient id="vg" cx="50%" cy="45%" r="75%"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".8"/></radialGradient>
+<radialGradient id="gl" cx="50%" cy="100%" r="80%"><stop offset="0" stop-color="#c9b8ff" stop-opacity=".15"/><stop offset="1" stop-color="#c9b8ff" stop-opacity="0"/></radialGradient>
+<radialGradient id="gl2" cx="100%" cy="0%" r="70%"><stop offset="0" stop-color="#4aa3ff" stop-opacity=".14"/><stop offset="1" stop-color="#4aa3ff" stop-opacity="0"/></radialGradient>
+<pattern id="sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#bfe3ff" opacity=".07"/><animateTransform attributeName="patternTransform" type="translate" from="0 0" to="0 4" dur="1.2s" repeatCount="indefinite"/></pattern>
+<filter id="g" x="-10%" y="-60%" width="120%" height="220%"><feGaussianBlur stdDeviation="1.7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="rc"><rect width="300" height="110" rx="0"/></clipPath>
+</defs>
+<g clip-path="url(#rc)">
+
+<polygon points="8,8 280,8 292,20 292,102 20,102 8,90" fill="#000"/>
+<polygon points="8,8 280,8 292,20 292,102 20,102 8,90" fill="#ffd2a6" fill-opacity=".05" stroke="#ffd2a6" stroke-opacity=".4"/>
+<rect x="8" y="24" width="3" height="62" fill="#ffd2a6" filter="url(#g)"/>
+<rect x="30" y="8" width="60" height="1.5" fill="#ffd2a6" filter="url(#g)"><animate attributeName="x" values="18;218;18" dur="5s" repeatCount="indefinite"/></rect>
+<circle cx="52" cy="55.0" r="21" fill="#000" stroke="#ffd2a6" stroke-opacity=".8"/>
+<circle cx="52" cy="55.0" r="25" fill="none" stroke="#ffd2a6" stroke-opacity=".3" stroke-dasharray="2 4"/>
+<path d="M40 46.0 H64 V64.0 H40 Z M40 46.0 L52 56.0 L64 46.0" fill="none" stroke="#ffd2a6" stroke-linejoin="round" filter="url(#g)"/>
+<text x="92" y="40" font-size="8" letter-spacing="2" fill="#8fb7d9" fill-opacity=".85">CHANNEL 02 ◦ GMAIL</text>
+<text x="92" y="62" font-size="11" font-weight="bold" letter-spacing="1" fill="#ffd2a6" filter="url(#g)">THE DEAD DROP</text>
+<text x="92" y="80" font-size="9" fill="#e6f1ff" fill-opacity=".65">leave a note. i read them all.</text>
+<text x="280" y="92" font-size="10" fill="#ffd2a6" fill-opacity=".85" text-anchor="end">▸<animate attributeName="x" values="278;284;278" dur="1.6s" repeatCount="indefinite"/></text>
+<rect width="300" height="110" fill="url(#sc)"/></g>
+
+</svg>
