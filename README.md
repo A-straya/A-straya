@@ -11,8 +11,13 @@
 
 </div>
 
-<img src="dossier_astraya.svg" alt="SUBJECT_ASTRAYA.DAT" width="70%" align="left"><img src="who_am_i.svg" alt="Who am I?" width="29%" align="left">
-<br clear="all">
+<div align="center">
+
+<img src="dossier_astraya.svg" alt="SUBJECT_ASTRAYA.DAT" width="100%">
+
+<img src="who_am_i.svg" alt="Who am I? Astraya: CS and networks student, white hat, learning CCNA, Linux and Python." width="100%">
+
+</div>
 
 <div align="center">
 
@@ -24,8 +29,13 @@
 
 </div>
 
-<img src="traceroute_astraya.svg" alt="Traceroute in motion: five hops, two silent hops, and a host that answers before you send." width="70%" align="left"><a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="discover_work.svg" alt="U want to discover my work? Follow the route." width="29%" align="left"></a>
-<br clear="all">
+<div align="center">
+
+<img src="traceroute_astraya.svg" alt="Traceroute in motion: five hops, two silent hops, and a host that answers before you send." width="100%">
+
+<a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="discover_work.svg" alt="U want to discover my work? Follow the route." width="100%"></a>
+
+</div>
 
 <div align="center">
 
@@ -66,4 +76,3 @@
 
 <img src="footer_astraya.svg" alt="End of transmission. Astraya." width="100%">
 
-</div>
