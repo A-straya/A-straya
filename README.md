@@ -72,7 +72,7 @@
 <br>
 <img src="nmap.svg" alt="Recon: Nmap" height="27">
 <img src="metasploit.svg" alt="Exploit: Metasploit" height="27">
-<img src="python.svg" alt="Learning: Python" height="27">
+
 
 <img src="footer_astraya.svg" alt="End of transmission. Astraya." width="100%">
 
