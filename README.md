@@ -1,196 +1,98 @@
-IT STILL NOT FINISHED
-
 <div align="center">
 
-<img src="./banner_gif_color.svg" width="100%" alt="session_01.exe // signal locked"/>
+<img src="banner.svg" alt="ASTRAYA // floating in the void" width="100%">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3800&pause=1400&color=BFE3FF&center=true&vCenter=true&width=620&height=40&lines=you+opened+this+page.;it+is+very+quiet+out+here.;the+oxygen+is+going+somewhere.;please+do+not+breathe+so+loud.;i+can+hear+you+scrolling." alt="transmission"/>
+<br>
 
-<br/>
+<img src="ccna1.svg" alt="CCNA 1: Intro to Networks">
+<img src="ccna2.svg" alt="CCNA 2: Switching, Routing, Wireless">
+<img src="ccna3.svg" alt="CCNA 3: Enterprise Networking">
+<img src="status.svg" alt="Status: online">
 
-<img src="./badges_status.svg" alt="status badges"/><br/>
-<img src="./badges_security.svg" alt="security badges"/><br/>
-<img src="./badges_stack.svg" alt="stack badges"/>
-
-<br/><br/>
-
-<img src="./band_who.svg" width="100%" alt="who am i"/>
+<img src="stars_watching.svg" alt="Sparse stars, and something that blinks" width="100%">
 
 </div>
 
+<img src="dossier_astraya.svg" alt="SUBJECT_ASTRAYA.DAT" width="560" align="left">
 
-<table>
-<tr>
-<td width="55%" align="center" valign="middle">
+### ⟦ WHO AM I? ⟧
 
-<img src="./dossier_astraya.svg" width="100%" alt="SUBJECT_ASTRAYA.DAT"/>
+**ASTRAYA.** cs + networks student. white hat. permission granted, always.
 
-</td>
-<td width="45%" align="left" valign="middle">
+- fluent in `ping`. scared of `sudo`.
+- i trust packets over people.
+- the logs say **1 observer**. not me.
+- i read the manual. it reads back.
 
-```text
- HELMET_LOG.TXT     O₂ ▓▓▓▓░░░░ 38%
- ───────────────────────────────────
- name ...... aya
- alias ..... astraya
- function .. cs + networks student
- hat ....... white
- origin .... earth (last confirmed)
- location .. localhost
- mental .... caffeinated
+`breath: irregular` `o₂: falling`
 
- i build networks, then i try
- to break them, politely, with
- permission, so nobody else
- gets to do it impolitely.
-
- i study how machines talk.
- they never stop. i listen.
- someone has to.
-```
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>▸ what i do out here</b> &nbsp;<sub>(the suit allows it)</sub></summary>
-
-<br/>
-
-```text
-   > design networks that stay up when everything else goes dark
-   > scan, map, test, report. never without permission.
-   > ccna labs, documented one by one, like a diary of small rooms
-   > linux, python, automation. teaching the machines to do my chores
-   > windows too. i study it the way you study a strange animal
-```
-
-</details>
-
-<details>
-<summary><b>▸ do not open</b> &nbsp;<sub>(you already did)</sub></summary>
-
-<br/>
-
-```text
-   the stars here do not twinkle.
-   twinkling needs air.
-
-   there is no air.
-
-   i keep talking anyway,
-   it makes the silence
-   feel like company.
-```
-
-</details>
-
-<br/>
+<br clear="all">
 
 <div align="center">
 
-<img src="./band_vitals.svg" width="100%" alt="vital signs"/>
+<img src="stars_watching.svg" alt="" width="100%">
 
-<br/>
+<img src="band_learning.svg" alt="Learnt: CCNA 1-3, Windows, PowerShell, Linux, Nmap, Wireshark. Still learning: Python, Packet Tracer, ethical hacking." width="100%">
 
-<table>
-<tr>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=astraya&show_icons=true&hide_border=true&bg_color=00000000&title_color=9FD0FF&text_color=BFE3FF&icon_color=C9B8FF&ring_color=4AA3FF&custom_title=VITAL%20SIGNS" width="100%" alt="vital signs"/></td>
-<td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=astraya&layout=compact&hide_border=true&bg_color=00000000&title_color=9FD0FF&text_color=BFE3FF&custom_title=SIGNAL%20SOURCES" width="100%" alt="signal sources"/></td>
-</tr>
-</table>
-
-<img src="https://streak-stats.demolab.com?user=astraya&hide_border=true&background=00000000&ring=9FD0FF&fire=C9B8FF&currStreakNum=E6F1FF&currStreakLabel=BFE3FF&sideNums=E6F1FF&sideLabels=9FD0FF&dates=8A93A6" width="70%" alt="breaths in a row"/>
-
-<br/><br/>
-
-<img src="./band_log.svg" width="100%" alt="signal log"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=astraya&bg_color=00000000&color=9fd0ff&line=4aa3ff&point=e6f1ff&area=true&area_color=2b7cff&hide_border=true&title_color=bfe3ff" width="100%" alt="heartbeat"/>
-
-<br/>
-
-<img src="./band_mission.svg" width="100%" alt="current mission"/>
+<img src="stars_watching.svg" alt="" width="100%">
 
 </div>
 
-```text
- ┌─ CAMPUS.pkt ─────────────────────────── cisco packet tracer ─┐
- │                                                              │
- │   CASA       OSPF area 1    10.1.0.0/16                      │
- │   RABAT      OSPF area 2    10.2.0.0/16                      │
- │   LAAYOUNE   OSPF area 3    10.3.0.0/16                      │
- │   DMZ        172.20.0.0/24  (the airlock)                    │
- │   PARIS      VPN hub        (the only way home)              │
- │                                                              │
- │   status ... still building                                  │
- └──────────────────────────────────────────────────────────────┘
-```
+<img src="traceroute_astraya.svg" alt="Traceroute in motion: five hops, two silent hops, and a host that answers before you send." width="640" align="left">
+
+<br><br>
+
+### ▼ &nbsp;U WANT TO DISCOVER MY WORK?
+
+**━━━━━━━━━━━━━━━━**
+
+every hop ends at a repository.
+
+**[➜ FOLLOW THE ROUTE](https://github.com/A-straya/CCNA-Learning-Path)**
+
+**━━━━━━━━━━━━━━━━**
+
+`CCNA` · `Linux` · `pentest` · `labs`
+
+<br clear="all">
 
 <div align="center">
 
-<sub>more small rooms &nbsp;→&nbsp; <a href="https://github.com/astraya?tab=repositories">all repositories</a> &nbsp;·&nbsp; ccna topologies, internet scanning, linux, python automation</sub>
+<img src="stars_watching.svg" alt="" width="100%">
 
-<br/><br/>
+<img src="chain_astraya.svg" alt="How I approach a dark host: scope, recon, scan, enumerate, access, fix. Built on CCNA 1-3." width="100%">
 
-<img src="./band_support.svg" width="100%" alt="life support"/>
+<img src="stars_watching.svg" alt="" width="100%">
 
-<table align="center">
-<tr>
-<td align="center" width="25%"><b>NETWORKING</b><br/><sub>OSPF · VLAN · DMZ<br/>VPN · CCNA labs</sub></td>
-<td align="center" width="25%"><b>SECURITY</b><br/><sub>white hat<br/>scanning · testing<br/>reporting</sub></td>
-<td align="center" width="25%"><b>SYSTEMS</b><br/><sub>Linux · Windows<br/>command line</sub></td>
-<td align="center" width="25%"><b>AUTOMATION</b><br/><sub>Python<br/>scripts that do<br/>my chores</sub></td>
-</tr>
-</table>
+<a href="https://github.com/A-straya/CCNA-Learning-Path"><img src="invitation_astraya.svg" alt="You are invited. Enter the repositories. Start small, keep going. Signed Astraya." width="100%"></a>
 
-<br/>
+<img src="stars_watching.svg" alt="" width="100%">
 
-<img src="./band_artifacts.svg" width="100%" alt="artifacts"/>
+<img src="contact_astraya.svg" alt="Contact me: LinkedIn, Gmail and TryHackMe." width="100%">
 
-<img src="https://github-profile-trophy.vercel.app/?username=astraya&theme=onedark&no-frame=true&no-bg=true&margin-w=12&row=1&column=7" alt="trophies"/>
+<br>
 
-<br/><br/>
+<a href="LINKEDIN_URL"><b>THRILLED TO ANNOUNCE™</b></a> &nbsp;◦&nbsp; <a href="mailto:YOUR_EMAIL@gmail.com"><b>THE DEAD DROP</b></a> &nbsp;◦&nbsp; <a href="TRYHACKME_URL"><b>THE LEGAL PLAYGROUND</b></a>
 
-<img src="./band_crawl.svg" width="100%" alt="something crawls"/>
+<br>
 
-<img src="https://raw.githubusercontent.com/astraya/astraya/output/github-snake-dark.svg" width="100%" alt="snake"/>
+<img src="windows.svg" alt="OS: Windows">
+<img src="linux.svg" alt="OS: Linux">
+<img src="kali.svg" alt="Distro: Kali Linux">
+<img src="powershell.svg" alt="Shell: PowerShell">
+<img src="bash.svg" alt="Shell: Bash">
+<img src="ssh.svg" alt="Remote: SSH">
+<br>
+<img src="netcat.svg" alt="Recon: Netcat">
+<img src="wireshark.svg" alt="Sniffing: Wireshark">
+<img src="tcpdump.svg" alt="Capture: tcpdump">
+<br>
+<img src="nmap.svg" alt="Recon: Nmap">
+<img src="metasploit.svg" alt="Exploit: Metasploit">
+<img src="python.svg" alt="Learning: Python">
 
-<br/>
+<br>
 
-<img src="./tband_terminal.svg" width="100%" alt="terminal"/>
-
-</div>
-
-```text
- $ whoami
- astraya
-
- $ status --now
-   learning ....... ccna, linux, python automation
-   building ....... CAMPUS.pkt
-   listening to ... the packets
-   o2 ............. low
-   mood ........... caffeinated
-
- $ ping the_void
- request timed out.
- request timed out.
- request timed out.
- _
-```
-
-<div align="center">
-
-<sub>▒ &nbsp; no one can hear you in space &nbsp;·&nbsp; but the port is open &nbsp;·&nbsp; knock politely &nbsp; ▒</sub>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=astraya&label=SOULS_PASSED_BY&color=1b3fb8&style=flat-square&labelColor=01020a" alt="views"/>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:1b3fb8,100:9fd0ff&height=110&section=footer&text=signal%20lost&fontColor=E6F1FF&fontSize=18&fontAlignY=70" width="100%" alt=""/>
+<img src="footer_astraya.svg" alt="End of transmission. Astraya." width="100%">
 
 </div>
