@@ -51,8 +51,8 @@
 
 <img src="contact_head.svg" alt="Contact me. Pick a door, knock politely." width="100%">
 
-<a href="LINKEDIN_URL"><img src="contact_linkedin.svg" alt="LinkedIn: Thrilled to Announce" width="32%"></a>
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="contact_gmail.svg" alt="Gmail: The Dead Drop" width="32%"></a>
+<a href="https://www.linkedin.com/in/aya-hathout-083227401/"><img src="contact_linkedin.svg" alt="LinkedIn: Thrilled to Announce" width="32%"></a>
+<a href="https://mail.google.com/mail/u/0/#inbox?compose=CllgCJTMXqbXfRgccrBPtdKfDhswfDGQFnJWTGxKGNcMQqDrXQmKTSZFdVnpjfKVNcVtHNpkzPL"><img src="contact_gmail.svg" alt="Gmail: The Dead Drop" width="32%"></a>
 <a href="TRYHACKME_URL"><img src="contact_tryhackme.svg" alt="TryHackMe: The Legal Playground" width="32%"></a>
 
 <img src="contact_foot.svg" alt="No one is coming, but you can write first. Astraya." width="100%">
