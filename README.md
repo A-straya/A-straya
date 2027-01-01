@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Astraya, Network and Security">
+  <img src="github-banner.gif" width="100%" alt="Astraya, Network and Security">
 </p>
 
 <p align="center">
